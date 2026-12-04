@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123f32">
+<title>EcoGuardian Privacy Policy</title>
+<style>
+:root{color-scheme:light;--forest:#123f32;--deep:#0c2d25;--cream:#f6f3e9;--paper:#fffefb;--ink:#20362c;--muted:#65736b;--line:#e3e7dc}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+header{background:var(--forest);color:#fff;padding:18px max(24px,calc((100vw - 900px)/2));font-weight:800}
+main{max-width:900px;margin:36px auto;padding:36px clamp(22px,5vw,52px);background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 24px #183c2910}
+h1,h2{color:var(--deep);line-height:1.2}h1{font-size:clamp(32px,5vw,46px);margin:0 0 8px}h2{font-size:23px;margin-top:32px}h3{font-size:17px;color:var(--forest);margin-top:24px}
+p,li{max-width:78ch}li{margin:8px 0}a{color:#23624c}footer{max-width:900px;margin:0 auto 34px;padding:0 24px;text-align:center;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><a href="index.html" style="color:#fff;text-decoration:none">EcoGuardian</a></header>
+<main>
+<h1>EcoGuardian Privacy Policy</h1>
+<p><strong>Effective date: December 4, 2026</strong></p>
+<p>EcoGuardian helps people report animals in need, find local responders, and coordinate rescue work. This policy explains what EcoGuardian handles, why, and what choices you have. For privacy questions or requests to access, correct, or delete account data, contact <a href="mailto:kkhush.b.bansal@gmail.com">kkhush.b.bansal@gmail.com</a>.</p>
+<h2>Information EcoGuardian handles</h2>
+<ul>
+<li><strong>Account information:</strong> your email address and account identifier are handled by Supabase Authentication when you create or sign in to an account.</li>
+<li><strong>Community profile:</strong> your handle, display name, city or region, chosen profile photo or avatar, and impact points are stored in Supabase and shown to signed-in EcoGuardian members.</li>
+<li><strong>Private profile preferences:</strong> age (optional), age range, daily goal, and onboarding choice are stored with your account and are not shown on your public community profile.</li>
+<li><strong>Rescue reports:</strong> animal or species details, description, time observed, report status, helper updates, and any photo you choose to add. Community map reports show a location rounded to an approximate area of about 1 km. The original pin is stored separately and is restricted to the reporter and active helpers.</li>
+<li><strong>Messages and community activity:</strong> friend requests, direct and group messages, meeting details, message attachments, block/report actions, and in-app notification records. Message attachments are limited to 10 MB and are available to the conversation participants. Messages and activity are stored by Supabase.</li>
+<li><strong>Camera, microphone, photos, and location:</strong> EcoGuardian requests access only when you choose a related feature, such as adding a report photo, choosing a profile photo, showing your location, or starting/joining a call. EcoGuardian does not track your location in the background.</li>
+</ul>
+<p>If EcoGuardian is running without a Supabase project configured, it uses local preview mode; actions in that mode stay on that device and are not shared with other users.</p>
+<h2>Location and map services</h2>
+<ul>
+<li>For map place search, EcoGuardian sends the search text and, when used to bias results, a location rounded to about 50 metres to Photon.</li>
+<li>For current-city Local Help search, EcoGuardian sends a point rounded to about 1 km to Photon/OpenStreetMap to identify the city, then requests public rescue and veterinary listings within the mapped city boundary. If you type a city and country instead, the app sends that city query and does not use your GPS for that search.</li>
+<li>Map tiles and public rescue listings come from OpenStreetMap services. Public report pins are approximate; precise pins are available only to the reporter and active helpers.</li>
+<li>If you tap <strong>Directions</strong>, EcoGuardian opens Google Maps with the selected destination and, when available, the chosen origin. Google Maps then handles that request under its own privacy policy.</li>
+</ul>
+<p>Location is used only for the feature you request. You can deny or revoke device location permission in your operating system settings. If you do not grant location, you can still type a city for Local Help.</p>
+<h2>Service providers and sharing</h2>
+<p>EcoGuardian uses service providers to operate its features:</p>
+<ul>
+<li><strong>Supabase</strong> provides account authentication, database, realtime updates, and file storage.</li>
+<li><strong>Photon and OpenStreetMap</strong> provide place search, map data, and Local Help listings. Requests may include the search text or approximate location described above.</li>
+<li><strong>Google Maps</strong> receives the route details only when you choose Directions.</li>
+<li><strong>Elfsight</strong> processes the text you send to the EcoGuardian AI chatbot. Please do not send it personal details or an animal’s exact location.</li>
+<li>The <strong>Animal Explorer and Wildlife Identifier</strong> are hosted separately at <a href="https://ecoguardian-animal-explorer.vercel.app/">ecoguardian-animal-explorer.vercel.app</a>. When you use them, their hosting and data providers process those requests under their own privacy terms.</li>
+<li>Voice and video calls use WebRTC between call participants, with Supabase used for call signaling. EcoGuardian does not provide call recording.</li>
+</ul>
+<p>EcoGuardian shares a message with its intended conversation participants and a rescue report with signed-in community members as described above. We do not sell personal information.</p>
+<h2>Storage, security, and retention</h2>
+<p>Account data, reports, messages, and selected photos are stored in the EcoGuardian Supabase project. Private data and files use access rules intended to limit access to the account owner, report participants, or message participants as appropriate. No online service can guarantee absolute security.</p>
+<p>We keep account-linked information while needed to provide the app and its rescue/community features. You can request access, correction, or deletion by emailing the address below. Some information may need to be retained for safety, abuse prevention, or legal reasons. Deletion from backups or service-provider systems may take additional time.</p>
+<h2>Your choices</h2>
+<ul>
+<li>You may leave optional age information blank.</li>
+<li>You may deny camera, microphone, photo-library, or location access and enable it later in your device settings.</li>
+<li>You can choose what to include in a rescue report and whether to send a message or join a call.</li>
+<li>You can block or report accounts in the app.</li>
+<li>You may email us to ask about or request access to, correction of, or deletion of your account information.</li>
+</ul>
+<h2>Changes and contact</h2>
+<p>We may update this policy when EcoGuardian’s features or data practices change. The effective date at the top will be updated when the policy changes.</p>
+<p>For privacy questions and data requests, email <a href="mailto:kkhush.b.bansal@gmail.com">kkhush.b.bansal@gmail.com</a>.</p>
+</main>
+<footer>EcoGuardian · Animal rescue, together</footer>
+</body>
+</html>
